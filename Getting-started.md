@@ -26,3 +26,8 @@ new: ```svn import /tmp/svn-template http://127.0.0.1/svn/admin_repo -m 'Create 
   [admin@localhost trunk]$ svn status
       ?       helloworld.txt
   ```
+- Add hellowordl.txt to svn list:
+  ```
+  [admin@localhost trunk]$ svn add helloworld.txt 
+    A         helloworld.txt
+  ```
