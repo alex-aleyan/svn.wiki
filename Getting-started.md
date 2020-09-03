@@ -20,3 +20,9 @@ new: ```svn import /tmp/svn-template http://127.0.0.1/svn/admin_repo -m 'Create 
       Last Changed Rev: 1
       Last Changed Date: 2020-09-03 16:25:36 -0400 (Thu, 03 Sep 2020)
   ```
+- Create a file and check the repo status:
+  ```
+  [admin@localhost trunk]$ touch helloworld.txt
+  [admin@localhost trunk]$ svn status
+      ?       helloworld.txt
+  ```
