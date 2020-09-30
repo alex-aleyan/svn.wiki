@@ -4,6 +4,10 @@
 orig: ```svn import -m 'Create trunk, branches, tags directory structure' /tmp/svn-template/ ``` \
 new: ```svn import /tmp/svn-template http://127.0.0.1/svn/admin_repo -m 'Create trunk, branches, tags dir structure' ```
 
+### Setup
+- To add a shortcut to **Repository Browser** on windows:
+    - ```"C:\Program Files\TortoiseSVN\bin\TortoiseProc.exe" /command:repobrowser /path:"svn:<SVN URL>"```
+
 ### SVN Intro:
 - To **clone** a repo: ```svn checkout http://127.0.0.1/svn/admin_repo --username=admin```
 - Show repo info:
